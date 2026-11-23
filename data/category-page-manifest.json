@@ -122,7 +122,7 @@
         "group":  "pokemon",
         "label":  "イーブイ",
         "slug":  "eevee",
-        "count":  26,
+        "count":  27,
         "path":  "/sleeves/pokemon/eevee/"
     },
     {
@@ -241,7 +241,7 @@
         "group":  "pokemon",
         "label":  "エーフィ",
         "slug":  "espeon",
-        "count":  8,
+        "count":  9,
         "path":  "/sleeves/pokemon/espeon/"
     },
     {
@@ -738,7 +738,7 @@
         "group":  "pokemon",
         "label":  "ケルディオ",
         "slug":  "pokemon-10147db9cd08",
-        "count":  1,
+        "count":  2,
         "path":  "/sleeves/pokemon/pokemon-10147db9cd08/"
     },
     {
@@ -815,7 +815,7 @@
         "group":  "pokemon",
         "label":  "コスモッグ",
         "slug":  "pokemon-51b23947f2a2",
-        "count":  2,
+        "count":  3,
         "path":  "/sleeves/pokemon/pokemon-51b23947f2a2/"
     },
     {
@@ -1032,7 +1032,7 @@
         "group":  "pokemon",
         "label":  "シャンデラ",
         "slug":  "pokemon-254717e4e141",
-        "count":  3,
+        "count":  4,
         "path":  "/sleeves/pokemon/pokemon-254717e4e141/"
     },
     {
@@ -2229,7 +2229,7 @@
         "group":  "pokemon",
         "label":  "ブラッキー",
         "slug":  "umbreon",
-        "count":  14,
+        "count":  15,
         "path":  "/sleeves/pokemon/umbreon/"
     },
     {
@@ -3664,7 +3664,7 @@
         "group":  "trainer",
         "label":  "リーリエ",
         "slug":  "lillie",
-        "count":  11,
+        "count":  12,
         "path":  "/sleeves/trainer/lillie/"
     },
     {
@@ -4252,7 +4252,7 @@
         "group":  "series",
         "label":  "限定デッキシールド",
         "slug":  "series-663175d07b07",
-        "count":  80,
+        "count":  81,
         "path":  "/sleeves/series/series-663175d07b07/"
     },
     {

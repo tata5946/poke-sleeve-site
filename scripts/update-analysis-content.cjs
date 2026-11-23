@@ -14,7 +14,7 @@ const rows = years.map(year => {
   return { year, count: items.length, priced: prices.length, median, highRate: prices.length ? prices.filter(value => value >= 3000).length / prices.length * 100 : null };
 });
 const table = `<section class="independent-year-analysis" data-quality-year-analysis="1"><h2>発売年別に、掲載数と相場を比較</h2>
-<p>掲載852商品のうち、発売前の記録を除いた有効な価格を持つ商品を集計しました。基準となる最新の週次データは${latest}週です。各商品の最終観測期間は異なり、週次がない場合は月次・年次を補完に使います。価格未取得の商品は価格統計の分母から除外します。</p>
+<p>掲載${data.length}商品のうち、発売前の記録を除いた有効な価格を持つ商品を集計しました。基準となる最新の週次データは${latest}週です。各商品の最終観測期間は異なり、週次がない場合は月次・年次を補完に使います。価格未取得の商品は価格統計の分母から除外します。</p>
 <div class="analysis-table-wrap"><table><thead><tr><th>発売年</th><th>掲載商品数</th><th>相場取得商品数</th><th>相場中央値</th><th>3,000円以上の割合</th></tr></thead><tbody>${rows.map(row => `<tr><td>${row.year}年</td><td>${row.count}</td><td>${row.priced}</td><td>${pricing.yen(row.median)}</td><td>${row.highRate == null ? '-' : row.highRate.toFixed(1) + '%'}</td></tr>`).join('')}</tbody></table></div>
 <p>中央値は商品ごとの参考相場を小さい順に並べた中央の値です。取引数で重みを付けた取引価格の中央値ではありません。3,000円以上の割合は、相場取得商品数を分母にしています。</p>
 <p>古い発売年には高価格の商品が含まれますが、同じ年代でも相場は幅広く、価格未取得の商品もあります。年代だけで価格を判断せず、商品ごとの観測期間と件数も確認してください。この集計だけから、古いことが価格上昇の原因だとはいえません。</p>

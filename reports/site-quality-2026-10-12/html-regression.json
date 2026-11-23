@@ -1,10 +1,10 @@
 {
-  "html_count": 1537,
-  "product_count": 852,
-  "card_prices_checked": 1764,
-  "ranked_reference_products": 810,
-  "sitemap_urls": 1207,
-  "ad_loader_pages": 1111,
+  "html_count": 1541,
+  "product_count": 856,
+  "card_prices_checked": 1771,
+  "ranked_reference_products": 813,
+  "sitemap_urls": 1212,
+  "ad_loader_pages": 1115,
   "excluded_ad_loaders": 0,
   "major_problem_count": 0,
   "problems": [],
@@ -732,7 +732,7 @@
     {
       "file": "sleeve/4521329116211/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329116211/",
-      "title": "ケルディオ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "title": "ケルディオ（2012年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329116211/",
       "ads": true,
@@ -1560,7 +1560,7 @@
     {
       "file": "sleeve/4521329190679/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329190679/",
-      "title": "リーリエ&コスモッグ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "title": "リーリエ&amp;コスモッグ（2016年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329190679/",
       "ads": true,
@@ -1807,6 +1807,15 @@
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329191959/",
       "ads": true,
+      "sitemap": true
+    },
+    {
+      "file": "sleeve/4521329192232/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329192232/",
+      "title": "シャンデラ（2017年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329192232/",
+      "ads": false,
       "sitemap": true
     },
     {
@@ -2157,6 +2166,15 @@
       "title": "オリジナルデッキシールド GX｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/45213292017013/",
+      "ads": false,
+      "sitemap": true
+    },
+    {
+      "file": "sleeve/45213292017014/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/45213292017014/",
+      "title": "リーリエ&amp;コスモッグ（2017年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/45213292017014/",
       "ads": false,
       "sitemap": true
     },
@@ -4854,7 +4872,7 @@
     {
       "file": "sleeve/4521329322827/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329322827/",
-      "title": "シャンデラ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "title": "シャンデラ（2021年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329322827/",
       "ads": true,
@@ -5995,6 +6013,15 @@
       "sitemap": true
     },
     {
+      "file": "sleeve/4521329365404/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329365404/",
+      "title": "イーブイズ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329365404/",
+      "ads": false,
+      "sitemap": true
+    },
+    {
       "file": "sleeve/4521329365435/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329365435/",
       "title": "カメックス｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
@@ -6397,6 +6424,15 @@
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329373300/",
       "ads": true,
+      "sitemap": true
+    },
+    {
+      "file": "sleeve/4521329373317/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329373317/",
+      "title": "ケルディオ（2022年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329373317/",
+      "ads": false,
       "sitemap": true
     },
     {
@@ -7998,7 +8034,7 @@
       "title": "ブルーブラック｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/65991/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -8007,7 +8043,7 @@
       "title": "シェイミ（2009年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/77832/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -8025,7 +8061,7 @@
       "title": "アルセウス｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/84718/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -8040,7 +8076,7 @@
     {
       "file": "sleeves/index.html",
       "url": "https://pokesuri-navi.com/sleeves/",
-      "title": "ポケモンカードのスリーブ一覧｜歴代デッキシールドの相場・価格【852種】",
+      "title": "ポケモンカードのスリーブ一覧｜歴代デッキシールドの相場・価格【856種】",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/",
       "ads": true,
@@ -8247,7 +8283,7 @@
     {
       "file": "sleeves/pokemon/eevee/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/eevee/",
-      "title": "イーブイのデッキシールド一覧｜歴代26種類・相場価格 | ポケスリ相場ナビ",
+      "title": "イーブイのデッキシールド一覧｜歴代27種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/eevee/",
       "ads": true,
@@ -8256,7 +8292,7 @@
     {
       "file": "sleeves/pokemon/espeon/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/espeon/",
-      "title": "エーフィのデッキシールド一覧｜歴代8種類・相場価格 | ポケスリ相場ナビ",
+      "title": "エーフィのデッキシールド一覧｜歴代9種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/espeon/",
       "ads": true,
@@ -8652,11 +8688,11 @@
     {
       "file": "sleeves/pokemon/pokemon-10147db9cd08/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-10147db9cd08/",
-      "title": "ケルディオのデッキシールド一覧｜歴代1種類・相場価格 | ポケスリ相場ナビ",
-      "noindex": true,
+      "title": "ケルディオのデッキシールド一覧｜歴代2種類・相場価格 | ポケスリ相場ナビ",
+      "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-10147db9cd08/",
-      "ads": false,
-      "sitemap": false
+      "ads": true,
+      "sitemap": true
     },
     {
       "file": "sleeves/pokemon/pokemon-105d071aa0ed/index.html",
@@ -8940,7 +8976,7 @@
     {
       "file": "sleeves/pokemon/pokemon-254717e4e141/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-254717e4e141/",
-      "title": "シャンデラのデッキシールド一覧｜歴代3種類・相場価格 | ポケスリ相場ナビ",
+      "title": "シャンデラのデッキシールド一覧｜歴代4種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-254717e4e141/",
       "ads": true,
@@ -9525,7 +9561,7 @@
     {
       "file": "sleeves/pokemon/pokemon-51b23947f2a2/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-51b23947f2a2/",
-      "title": "コスモッグのデッキシールド一覧｜歴代2種類・相場価格 | ポケスリ相場ナビ",
+      "title": "コスモッグのデッキシールド一覧｜歴代3種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-51b23947f2a2/",
       "ads": true,
@@ -12189,7 +12225,7 @@
     {
       "file": "sleeves/pokemon/umbreon/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/umbreon/",
-      "title": "ブラッキーのデッキシールド一覧｜歴代14種類・相場価格 | ポケスリ相場ナビ",
+      "title": "ブラッキーのデッキシールド一覧｜歴代15種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/umbreon/",
       "ads": true,
@@ -12549,7 +12585,7 @@
     {
       "file": "sleeves/series/series-663175d07b07/index.html",
       "url": "https://pokesuri-navi.com/sleeves/series/series-663175d07b07/",
-      "title": "限定デッキシールド一覧｜歴代80種類・相場価格 | ポケスリ相場ナビ",
+      "title": "限定デッキシールド一覧｜歴代81種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/series/series-663175d07b07/",
       "ads": true,
@@ -13089,7 +13125,7 @@
     {
       "file": "sleeves/trainer/lillie/index.html",
       "url": "https://pokesuri-navi.com/sleeves/trainer/lillie/",
-      "title": "リーリエのデッキシールド一覧｜歴代11種類・相場価格 | ポケスリ相場ナビ",
+      "title": "リーリエのデッキシールド一覧｜歴代12種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/trainer/lillie/",
       "ads": true,

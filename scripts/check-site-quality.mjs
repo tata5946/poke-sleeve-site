@@ -88,7 +88,7 @@ const expectedOrder = data.filter(sleeve => pricing.quote(sleeve)).sort((a, b) =
 assert.deepEqual(rankIds.map(item => item.id), expectedOrder.map(sleeve => String(sleeve.id)), 'Shared reference price ranking');
 for (const item of rankIds) {
   const html = read('sleeve/' + route(item.id) + '/index.html');
-  const position = html.match(/market-position-value">([\d,]+)<small> 位 \/ 852種類/);
+  const position = html.match(new RegExp('market-position-value">([\\d,]+)<small> 位 / ' + data.length + '種類'));
   if (!position || Number(position[1].replaceAll(',', '')) !== item.rank) issue('sleeve/' + route(item.id), 'PRICE_RANK', 'Individual rank differs from price ranking');
 }
 const report = { html_count: pages.length, product_count: data.length, card_prices_checked: cards.length,

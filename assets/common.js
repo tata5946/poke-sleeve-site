@@ -11,9 +11,9 @@ const GAS_URL = "https://script.google.com/macros/s/AKfycbwSJdC1W3YoXLHTLU-L0aLD
 const GA_MEASUREMENT_ID = "G-FLDX8EB1W8";
 const FAVICON_PATH = "./assets/favicon-512x512.png";
 /* STATIC_CATALOG_META_START */
-const SITE_CATALOG_COUNT = 852;
-const LOCAL_DATA_URL = "./data.json?v=catalog-854b9c6ca9c3";
-const CATALOG_CACHE_REVISION = "854b9c6ca9c3";
+const SITE_CATALOG_COUNT = 856;
+const LOCAL_DATA_URL = "./data.json?v=catalog-71bd4c7b50c8";
+const CATALOG_CACHE_REVISION = "71bd4c7b50c8";
 /* STATIC_CATALOG_META_END */
 
 function getCatalogCount() { return SITE_CATALOG_COUNT; }
