@@ -3327,6 +3327,9 @@
       object-fit: cover;
       background: transparent;
     }
+    .release-feature-image[src$="/hadou-seeker-banner-home.jpg"] {
+      object-position: center bottom;
+    }
     .release-feature-caption {
       position: absolute;
       left: 0;
@@ -7287,6 +7290,10 @@
 
     const RELEASE_FEATURE_BANNERS = [
       {
+        imageSrc: "./assets/hadou-seeker-banner-home.jpg",
+        label: "ハドウシーカー発売関連デッキシールド"
+      },
+      {
         href: "./30th-celebration.html",
         imageSrc: "./assets/30th%20celebration.png",
         label: "30th CELEBRATION発売関連デッキシールド"
@@ -7366,7 +7373,7 @@
         const logicalIndex = index % dotCount;
         const banner = banners[logicalIndex];
         return `
-        <a class="release-feature-card release-feature-card--image" href="${escapeHtml(banner.href)}" data-banner-index="${logicalIndex}" aria-label="${escapeHtml(banner.label)}を見る">
+        <a class="release-feature-card release-feature-card--image" href="${escapeHtml(banner.href || banner.imageSrc)}" data-banner-index="${logicalIndex}" aria-label="${escapeHtml(banner.label)}${banner.href ? "を見る" : "のバナー画像を拡大する"}">
           <img class="release-feature-image" src="${escapeHtml(banner.imageSrc)}" alt="${escapeHtml(banner.label)}" loading="eager" decoding="async">
           <span class="release-feature-caption">${escapeHtml(banner.label)}</span>
         </a>
