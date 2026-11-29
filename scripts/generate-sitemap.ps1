@@ -101,6 +101,7 @@ $staticPages = @(
   "surge.html",
   "index-market.html",
   "articles.html",
+  "hadou-seeker.html",
   "30th-celebration.html",
   "abyss-eye.html",
   "chaos-rising.html",
