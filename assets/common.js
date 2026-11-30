@@ -12,8 +12,8 @@ const GA_MEASUREMENT_ID = "G-FLDX8EB1W8";
 const FAVICON_PATH = "./assets/favicon-512x512.png";
 /* STATIC_CATALOG_META_START */
 const SITE_CATALOG_COUNT = 861;
-const LOCAL_DATA_URL = "./data.json?v=catalog-36364bfa3a2d";
-const CATALOG_CACHE_REVISION = "36364bfa3a2d";
+const LOCAL_DATA_URL = "./data.json?v=catalog-024304a64f83";
+const CATALOG_CACHE_REVISION = "024304a64f83";
 /* STATIC_CATALOG_META_END */
 
 function getCatalogCount() { return SITE_CATALOG_COUNT; }

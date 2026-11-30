@@ -34,14 +34,19 @@ const twoPoints = [
   { type: 'weekly', date: '2026-09-21', price: 1800, count: 8 },
   { type: 'weekly', date: '2026-09-28', price: 1777, count: 4 }
 ];
+const periods = ['3m', 'monthly', 'all'];
+const volumeCounts = chart => [...chart.matchAll(/data-volume-count="(\d+)"/g)]
+  .map(match => Number(match[1]));
+
 for (mobile of [false, true]) {
-  const chart = render(twoPoints, '3m');
-  assert.equal([...chart.matchAll(/class="chart-volume-bar"/g)].length, 2, 'Both endpoints must have volume bars');
-  assert.match(chart, />8件<\/text>/);
-  assert.match(chart, />4件<\/text>/);
-  for (const mode of ['all', 'monthly']) assert.doesNotMatch(render(twoPoints, mode), /chart-volume-bar|\d+件/);
-  assert.doesNotMatch(render(twoPoints.map(point => ({ ...point, count: null })), '3m'), /chart-volume-bar|NaN/);
-  for (const mode of ['3m', 'all', 'monthly']) {
+  for (const mode of periods) {
+    const chart = render(twoPoints, mode);
+    assert.deepEqual(volumeCounts(chart), [8, 4], `${mode}: both endpoints must have volume bars`);
+    assert.match(chart, />8件<\/text>/);
+    assert.match(chart, />4件<\/text>/);
+    const uncounted = twoPoints.map(point => ({ ...point, count: null }));
+    assert.doesNotMatch(render(uncounted, mode), /chart-volume-bar|\d+件|NaN/);
+
     context.mode = mode;
     context.point = twoPoints[0];
     runInContext('renderSinglePriceCard("weeklyChart", point, mode)', context);
@@ -52,11 +57,12 @@ for (mobile of [false, true]) {
 let checked = 0;
 for (const sleeve of data.sleeves) {
   context.sleeve = sleeve;
-  const points = runInContext('getSeriesForMode(sleeve, "3m")', context);
-  if (points.length >= 2) {
-    const chart = render(points, '3m');
-    const counts = [...chart.matchAll(/data-volume-count="(\d+)"/g)].map(match => Number(match[1]));
-    assert.deepEqual(counts, Array.from(points.filter(point => point.count > 0), point => point.count), sleeve.id);
+  for (const mode of periods) {
+    context.mode = mode;
+    const points = runInContext('getSeriesForMode(sleeve, mode)', context);
+    if (points.length < 2) continue;
+    const chart = render(points, mode);
+    assert.deepEqual(volumeCounts(chart), Array.from(points.filter(point => point.count > 0), point => point.count), `${sleeve.id}: ${mode}`);
     checked++;
   }
   const id = String(sleeve.id);
@@ -67,4 +73,4 @@ for (const sleeve of data.sleeves) {
     assert.equal(page.match(pattern)?.[0], template.match(pattern)?.[0], `${id}: chart must match the template`);
   }
 }
-console.log(`PASS: desktop/mobile weekly bars and counts, two-point and single-point observations, monthly/all exclusion; ${checked} real charts and ${data.sleeves.length} generated pages.`);
+console.log(`PASS: desktop/mobile volume bars across all periods, weekly single-point counts; ${checked} real charts and ${data.sleeves.length} generated pages.`);

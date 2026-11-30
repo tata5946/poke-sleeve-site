@@ -59,7 +59,7 @@
         "group":  "pokemon",
         "label":  "アブソル",
         "slug":  "pokemon-327432ff9dcd",
-        "count":  2,
+        "count":  3,
         "path":  "/sleeves/pokemon/pokemon-327432ff9dcd/"
     },
     {
@@ -213,7 +213,7 @@
         "group":  "pokemon",
         "label":  "ウパー",
         "slug":  "pokemon-6d42e9e47fbc",
-        "count":  1,
+        "count":  2,
         "path":  "/sleeves/pokemon/pokemon-6d42e9e47fbc/"
     },
     {
@@ -400,6 +400,13 @@
     },
     {
         "group":  "pokemon",
+        "label":  "カイリキー",
+        "slug":  "pokemon-2bd612003b5a",
+        "count":  1,
+        "path":  "/sleeves/pokemon/pokemon-2bd612003b5a/"
+    },
+    {
+        "group":  "pokemon",
         "label":  "カイリュー",
         "slug":  "dragonite",
         "count":  10,
@@ -474,6 +481,13 @@
         "slug":  "garchomp",
         "count":  8,
         "path":  "/sleeves/pokemon/garchomp/"
+    },
+    {
+        "group":  "pokemon",
+        "label":  "カポエラー",
+        "slug":  "pokemon-4566811caef9",
+        "count":  1,
+        "path":  "/sleeves/pokemon/pokemon-4566811caef9/"
     },
     {
         "group":  "pokemon",
@@ -577,7 +591,7 @@
         "group":  "pokemon",
         "label":  "キュウコン",
         "slug":  "pokemon-92b953923502",
-        "count":  2,
+        "count":  3,
         "path":  "/sleeves/pokemon/pokemon-92b953923502/"
     },
     {
@@ -1704,7 +1718,7 @@
         "group":  "pokemon",
         "label":  "ヌオー",
         "slug":  "pokemon-3758d4876bac",
-        "count":  2,
+        "count":  3,
         "path":  "/sleeves/pokemon/pokemon-3758d4876bac/"
     },
     {
@@ -2978,7 +2992,7 @@
         "group":  "pokemon",
         "label":  "ルカリオ",
         "slug":  "lucario",
-        "count":  10,
+        "count":  11,
         "path":  "/sleeves/pokemon/lucario/"
     },
     {
@@ -3006,7 +3020,7 @@
         "group":  "pokemon",
         "label":  "ルチャブル",
         "slug":  "pokemon-c83251d87415",
-        "count":  1,
+        "count":  2,
         "path":  "/sleeves/pokemon/pokemon-c83251d87415/"
     },
     {
@@ -3062,7 +3076,7 @@
         "group":  "pokemon",
         "label":  "ロコン",
         "slug":  "vulpix",
-        "count":  7,
+        "count":  8,
         "path":  "/sleeves/pokemon/vulpix/"
     },
     {
@@ -4224,7 +4238,7 @@
         "group":  "series",
         "label":  "メガシンカ",
         "slug":  "series-7b7fcccdf210",
-        "count":  45,
+        "count":  47,
         "path":  "/sleeves/series/series-7b7fcccdf210/"
     },
     {
