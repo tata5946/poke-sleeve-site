@@ -1,10 +1,10 @@
 {
-  "html_count": 1549,
+  "html_count": 1550,
   "product_count": 861,
   "card_prices_checked": 1782,
-  "ranked_reference_products": 817,
+  "ranked_reference_products": 826,
   "sitemap_urls": 1220,
-  "ad_loader_pages": 1121,
+  "ad_loader_pages": 1130,
   "excluded_ad_loaders": 0,
   "major_problem_count": 0,
   "problems": [],
@@ -829,6 +829,15 @@
       "sitemap": true
     },
     {
+      "file": "sleeve/4521329125510/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329125510/",
+      "title": "シャンデラ（2017年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329125510/",
+      "ads": true,
+      "sitemap": true
+    },
+    {
       "file": "sleeve/4521329125527/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329125527/",
       "title": "バチュル｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
@@ -1005,7 +1014,7 @@
       "title": "ゲッコウガ（2014年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329135175/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -1821,11 +1830,11 @@
     {
       "file": "sleeve/4521329192232/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329192232/",
-      "title": "シャンデラ（2017年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
-      "noindex": false,
-      "canonical": "https://pokesuri-navi.com/sleeve/4521329192232/",
+      "title": "???????????????????????????",
+      "noindex": true,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329125510/",
       "ads": false,
-      "sitemap": true
+      "sitemap": false
     },
     {
       "file": "sleeve/45213292005001/index.html",
@@ -2103,7 +2112,7 @@
       "title": "チャンピオンズ リーグ 2018｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/45213292017005/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -2157,7 +2166,7 @@
       "title": "やまおとこ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/45213292017011/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -6027,7 +6036,7 @@
       "title": "イーブイズ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329365404/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -6441,7 +6450,7 @@
       "title": "ケルディオ（2022年発売）｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329373317/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -7710,7 +7719,7 @@
       "title": "ロコン＆キュウコン｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329461618/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -8061,7 +8070,7 @@
       "title": "メガアブソルＺ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329463926/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -8070,7 +8079,7 @@
       "title": "ヌオー＆ウパー｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329464121/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
