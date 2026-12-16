@@ -122,7 +122,7 @@
         "group":  "pokemon",
         "label":  "イーブイ",
         "slug":  "eevee",
-        "count":  27,
+        "count":  28,
         "path":  "/sleeves/pokemon/eevee/"
     },
     {
@@ -444,7 +444,7 @@
         "group":  "pokemon",
         "label":  "カビゴン",
         "slug":  "snorlax",
-        "count":  8,
+        "count":  9,
         "path":  "/sleeves/pokemon/snorlax/"
     },
     {
@@ -2012,7 +2012,7 @@
         "group":  "pokemon",
         "label":  "ピカチュウ",
         "slug":  "pikachu",
-        "count":  134,
+        "count":  137,
         "path":  "/sleeves/pokemon/pikachu/"
     },
     {
@@ -2705,7 +2705,7 @@
         "group":  "pokemon",
         "label":  "メタモン",
         "slug":  "pokemon-703f885a1ba5",
-        "count":  4,
+        "count":  5,
         "path":  "/sleeves/pokemon/pokemon-703f885a1ba5/"
     },
     {

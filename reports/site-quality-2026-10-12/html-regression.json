@@ -1,9 +1,9 @@
 {
-  "html_count": 1550,
-  "product_count": 861,
-  "card_prices_checked": 1782,
+  "html_count": 1554,
+  "product_count": 865,
+  "card_prices_checked": 1785,
   "ranked_reference_products": 826,
-  "sitemap_urls": 1220,
+  "sitemap_urls": 1224,
   "ad_loader_pages": 1130,
   "excluded_ad_loaders": 0,
   "major_problem_count": 0,
@@ -7705,11 +7705,47 @@
       "sitemap": true
     },
     {
+      "file": "sleeve/4521329458830/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329458830/",
+      "title": "Eevee Collection｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329458830/",
+      "ads": false,
+      "sitemap": true
+    },
+    {
       "file": "sleeve/4521329458908/index.html",
       "url": "https://pokesuri-navi.com/sleeve/4521329458908/",
       "title": "ガッツファイト｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329458908/",
+      "ads": false,
+      "sitemap": true
+    },
+    {
+      "file": "sleeve/4521329460819/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329460819/",
+      "title": "十ポケ十色｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329460819/",
+      "ads": false,
+      "sitemap": true
+    },
+    {
+      "file": "sleeve/4521329461243/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329461243/",
+      "title": "逃 ピカチュウ カビゴン｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329461243/",
+      "ads": false,
+      "sitemap": true
+    },
+    {
+      "file": "sleeve/4521329461250/index.html",
+      "url": "https://pokesuri-navi.com/sleeve/4521329461250/",
+      "title": "PIKACHU DINER｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
+      "noindex": false,
+      "canonical": "https://pokesuri-navi.com/sleeve/4521329461250/",
       "ads": false,
       "sitemap": true
     },
@@ -8139,7 +8175,7 @@
     {
       "file": "sleeves/index.html",
       "url": "https://pokesuri-navi.com/sleeves/",
-      "title": "ポケモンカードのスリーブ一覧｜歴代デッキシールドの相場・価格【861種】",
+      "title": "ポケモンカードのスリーブ一覧｜歴代デッキシールドの相場・価格【865種】",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/",
       "ads": true,
@@ -8346,7 +8382,7 @@
     {
       "file": "sleeves/pokemon/eevee/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/eevee/",
-      "title": "イーブイのデッキシールド一覧｜歴代27種類・相場価格 | ポケスリ相場ナビ",
+      "title": "イーブイのデッキシールド一覧｜歴代28種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/eevee/",
       "ads": true,
@@ -8481,7 +8517,7 @@
     {
       "file": "sleeves/pokemon/pikachu/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/pikachu/",
-      "title": "ピカチュウのデッキシールド一覧｜歴代134種類・相場価格 | ポケスリ相場ナビ",
+      "title": "ピカチュウのデッキシールド一覧｜歴代137種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/pikachu/",
       "ads": true,
@@ -10110,7 +10146,7 @@
     {
       "file": "sleeves/pokemon/pokemon-703f885a1ba5/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-703f885a1ba5/",
-      "title": "メタモンのデッキシールド一覧｜歴代4種類・相場価格 | ポケスリ相場ナビ",
+      "title": "メタモンのデッキシールド一覧｜歴代5種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/pokemon-703f885a1ba5/",
       "ads": true,
@@ -12297,7 +12333,7 @@
     {
       "file": "sleeves/pokemon/snorlax/index.html",
       "url": "https://pokesuri-navi.com/sleeves/pokemon/snorlax/",
-      "title": "カビゴンのデッキシールド一覧｜歴代8種類・相場価格 | ポケスリ相場ナビ",
+      "title": "カビゴンのデッキシールド一覧｜歴代9種類・相場価格 | ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeves/pokemon/snorlax/",
       "ads": true,
