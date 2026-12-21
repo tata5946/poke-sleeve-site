@@ -1,5 +1,5 @@
 {
-  "latestWeek": "2026-12-07",
+  "latestWeek": "2026-12-14",
   "conditions": "Shared reference quotes; valid latest observation per product; unpriced products excluded from price denominators.",
   "rows": [
     {
@@ -62,7 +62,7 @@
       "year": 2012,
       "count": 31,
       "priced": 27,
-      "median": 4000,
+      "median": 4400,
       "highRate": 62.96296296296296
     },
     {
@@ -82,15 +82,15 @@
     {
       "year": 2015,
       "count": 35,
-      "priced": 33,
-      "median": 2800,
-      "highRate": 48.484848484848484
+      "priced": 34,
+      "median": 2700,
+      "highRate": 44.11764705882353
     },
     {
       "year": 2016,
       "count": 39,
       "priced": 37,
-      "median": 3900,
+      "median": 3888,
       "highRate": 64.86486486486487
     },
     {
@@ -105,62 +105,62 @@
       "count": 55,
       "priced": 53,
       "median": 2555,
-      "highRate": 47.16981132075472
+      "highRate": 45.28301886792453
     },
     {
       "year": 2019,
       "count": 82,
       "priced": 79,
-      "median": 1999,
+      "median": 1900,
       "highRate": 17.72151898734177
     },
     {
       "year": 2020,
       "count": 82,
       "priced": 82,
-      "median": 1999.5,
-      "highRate": 26.82926829268293
+      "median": 2040,
+      "highRate": 25.609756097560975
     },
     {
       "year": 2021,
       "count": 71,
       "priced": 70,
-      "median": 1245,
+      "median": 1231,
       "highRate": 11.428571428571429
     },
     {
       "year": 2022,
       "count": 89,
       "priced": 89,
-      "median": 910,
+      "median": 999,
       "highRate": 1.1235955056179776
     },
     {
       "year": 2023,
       "count": 75,
       "priced": 75,
-      "median": 838,
-      "highRate": 2.666666666666667
+      "median": 850,
+      "highRate": 4
     },
     {
       "year": 2024,
       "count": 71,
       "priced": 71,
-      "median": 1099,
+      "median": 1140,
       "highRate": 7.042253521126761
     },
     {
       "year": 2025,
       "count": 73,
       "priced": 73,
-      "median": 1111,
+      "median": 1106,
       "highRate": 1.36986301369863
     },
     {
       "year": 2026,
       "count": 37,
-      "priced": 31,
-      "median": 1280,
+      "priced": 33,
+      "median": 1225,
       "highRate": 0
     }
   ]

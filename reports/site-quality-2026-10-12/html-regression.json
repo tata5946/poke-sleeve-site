@@ -2,9 +2,9 @@
   "html_count": 1554,
   "product_count": 865,
   "card_prices_checked": 1785,
-  "ranked_reference_products": 826,
+  "ranked_reference_products": 829,
   "sitemap_urls": 1224,
-  "ad_loader_pages": 1130,
+  "ad_loader_pages": 1133,
   "excluded_ad_loaders": 0,
   "major_problem_count": 0,
   "problems": [],
@@ -1086,7 +1086,7 @@
       "title": "ヌメラだもの。｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329135557/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -7719,7 +7719,7 @@
       "title": "ガッツファイト｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329458908/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
@@ -7908,7 +7908,7 @@
       "title": "メガルカリオＺ｜デッキシールドの相場・価格推移｜ポケスリ相場ナビ",
       "noindex": false,
       "canonical": "https://pokesuri-navi.com/sleeve/4521329462837/",
-      "ads": false,
+      "ads": true,
       "sitemap": true
     },
     {
